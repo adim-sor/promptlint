@@ -1,0 +1,6 @@
+[project]
+name = "promptlint"
+version = "0.1.0"
+description = "Lint markdown prompt files for empty sections, duplicate headings and oversized lines."
+authors = [{ name = "Owen Hayes" }]
+requires-python = ">=3.10"
